@@ -22,6 +22,7 @@
 
 ## Contact
 
+- Location: Pohang, South Korea
 - GitHub: [@s22600080](https://github.com/s22600080)
 <!-- 공개해도 되는 이메일이나 블로그 주소를 아래 형식으로 한 줄 추가하세요.
 - Email: you@example.com
