@@ -9,16 +9,15 @@
 | 프로젝트 | 한 줄 설명 | 스택 | 링크 |
 | --- | --- | --- | --- |
 | [curriculum-routine-v3](https://github.com/s22600080/curriculum-routine-v3) | 계정별 학습 계획을 PostgreSQL에 저장하고 여러 기기에서 동기화하는 PWA. 공개 프리뷰 | React, Vite, FastAPI, PostgreSQL, PWA | [사이트](https://curriculum-routine-v3.vercel.app) · [검증 기록](https://github.com/s22600080/curriculum-routine-v3/blob/main/docs/RELEASE_READINESS.md) |
-| [knowledge-organizer](https://github.com/s22600080/knowledge-organizer) | Obsidian 노트를 로컬에서 검증·분류하는 도구. 자동 테스트 89개 | Python, FastAPI, SQLite | [저장소](https://github.com/s22600080/knowledge-organizer) |
+| [knowledge-organizer](https://github.com/s22600080/knowledge-organizer) | Obsidian 노트를 로컬에서 검증·분류하는 도구. 자동 테스트 93개 | Python, FastAPI, SQLite | [저장소](https://github.com/s22600080/knowledge-organizer) |
 | [bored-platform](https://github.com/s22600080/bored-platform) | 심심함을 재미로 바꾸는 인터랙티브 미니게임 PWA (서버 없이 동작) | Next.js, TypeScript | [사이트](https://bored-platform.vercel.app) |
-| [handong-university-web-projects](https://github.com/s22600080/handong-university-web-projects) | 한동자리: 교내 학습공간 좌석 관리 프로토타입 | HTML | [사이트](https://handong-jari.vercel.app) |
+| 한동자리 | 교내 학습공간 좌석 안내 시연 프로토타입(QR 인증 흐름, 가상 데이터). 소스는 비공개로 전환했습니다 | React, Vite, Tailwind | [사이트](https://handong-jari.vercel.app) |
 | [bbok-alarm](https://github.com/s22600080/bbok-alarm) | 놓친 알림을 방해되지 않는 순간에 다시 알려 주는 Android 스파이크와 시안 | Kotlin, Android | [시안](https://bbok-alarm.vercel.app) |
-| [curriculum-app](https://github.com/s22600080/curriculum-app) | 커리큘럼·공모전 매칭 모바일 앱 | Expo, React Native, Supabase | — |
 
 ## 검증 기록
 
 - **curriculum-routine-v3**: GitHub Actions에서 프런트 테스트·빌드와 PostgreSQL 16 기반 API 테스트를 실행합니다. 2026-12-14 Production에서 가입 → 상태 저장 → 계정 삭제 → 기존 토큰 무효화 → 재로그인 거부 흐름을 확인했습니다. 남은 위험과 미검증 항목은 [RELEASE_READINESS.md](https://github.com/s22600080/curriculum-routine-v3/blob/main/docs/RELEASE_READINESS.md)에 있습니다.
-- **knowledge-organizer**: 로컬 테스트 89개 통과(4개 skip), 중복·링크 검사와 마이그레이션 테스트를 포함합니다.
+- **knowledge-organizer**: 로컬 테스트 93개 통과(2026-12-14 실행), 중복·링크 검사와 마이그레이션 테스트를 포함합니다.
 - 그 밖의 저장소는 프로토타입·시안·기획 단계이며, 운영 검증을 주장하지 않습니다.
 
 ## 이렇게 작업합니다
