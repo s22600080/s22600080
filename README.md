@@ -13,6 +13,7 @@
 | [bored-platform](https://github.com/s22600080/bored-platform) | 심심함을 재미로 바꾸는 인터랙티브 미니게임 PWA (서버 없이 동작) | Next.js, TypeScript | [사이트](https://bored-platform.vercel.app) |
 | 한동자리 | 교내 학습공간 좌석 안내 시연 프로토타입(QR 인증 흐름, 가상 데이터). 소스는 비공개로 전환했습니다 | React, Vite, Tailwind | [사이트](https://handong-jari.vercel.app) |
 | [bbok-alarm](https://github.com/s22600080/bbok-alarm) | 놓친 알림을 방해되지 않는 순간에 다시 알려 주는 Android 스파이크와 시안 | Kotlin, Android | [시안](https://bbok-alarm.vercel.app) |
+| [raw-core](https://github.com/s22600080/raw-core) | 대학생 공고 모음: 원문 보기·조건 매칭·공고별 AI 질의 (Vercel 서버리스, 예시 데이터) | Node.js, Vercel Functions | [사이트](https://raw-core.vercel.app) |
 
 ## 검증 기록
 
