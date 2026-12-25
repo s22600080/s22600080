@@ -14,6 +14,8 @@
 | 한동자리 | 교내 학습공간 좌석 안내 시연 프로토타입(QR 인증 흐름, 가상 데이터). 소스는 비공개로 전환했습니다 | React, Tailwind CSS | [사이트](https://handong-jari.vercel.app) |
 | [bbok-alarm](https://github.com/s22600080/bbok-alarm) | 놓친 알림을 방해되지 않는 순간에 다시 알려 주는 Android 스파이크와 시안 | Kotlin, Android | [시안](https://bbok-alarm.vercel.app) |
 | [raw-core](https://github.com/s22600080/raw-core) | 대학생 공고 모음: 원문 보기·조건 매칭·공고별 AI 질의 (Vercel 서버리스, 예시 데이터) | Node.js, Vercel Functions | [사이트](https://raw-core.vercel.app) |
+| [brain-explorer](https://github.com/s22600080/brain-explorer) | 3D 뇌를 돌려 부위를 고르면 설명과 훈련 게임 8종으로 이어지는 웹 게임. 의료용 검사가 아닙니다 | HTML, JavaScript, three.js | [해보기](https://s22600080.github.io/brain-explorer/) |
+| [smart-math-paper](https://github.com/s22600080/smart-math-paper) | 종이를 접고 구부리는 동작을 화면의 3D 수학 모델과 잇는 학습 교구 기획. 실물 시제품은 아직 없습니다 | 센서 보드 프로그램, 측정 앱, 조립 도면 | [저장소](https://github.com/s22600080/smart-math-paper) |
 
 ## 검증 기록
 
