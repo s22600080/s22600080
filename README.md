@@ -8,7 +8,7 @@
 
 - [한동자리](https://handong-jari.vercel.app): 교내 좌석 안내 시연
 - [커리큘럼 루틴](https://github.com/s22600080/curriculum-routine-v3): 학습 플래너(PWA)
-- [뾱알림](https://github.com/s22600080/bbok-alarm): 놓친 알림을 다시 알려 주는 Android 앱(개념 설계 단계)
+- [뾱알림](https://github.com/s22600080/bbok-alarm): 놓친 알림을 다시 알려 주는 Android 앱(출시 준비 중, 실제 폰에서는 미검증)
 - [두뇌 탐험](https://github.com/s22600080/brain-explorer), [bored-platform](https://github.com/s22600080/bored-platform): 웹 게임
 - [knowledge-organizer](https://github.com/s22600080/knowledge-organizer): Obsidian 노트 도구
 
