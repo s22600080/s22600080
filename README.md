@@ -13,7 +13,7 @@
 | 프로젝트 | 소개 | 바로가기 | 상태 / 검증 |
 | --- | --- | --- | --- |
 | **커리큘럼 루틴** | FastAPI + PostgreSQL 백엔드와 오프라인 우선 PWA 동기화를 지원하는 학습 플래너 | [Live](https://curriculum-routine-v3.vercel.app) · [Repo](https://github.com/s22600080/curriculum-routine-v3) | 웹 배포 |
-| **한동자리** | 한동대학교 교내 스터디 공간 좌석 안내 시연 웹앱 | [Live](https://handong-jari.vercel.app) | 시연 프로토타입 |
+| **한동자리** | 한동대학교 교내 스터디 공간 좌석 안내 시연 웹앱 | [Live](https://handong-jari.vercel.app) · [Repo](https://github.com/s22600080/handong-university-web-projects) | 시연 프로토타입 |
 | **모름도 괜찮아** | 질문에 고르기만 하면 나에 대한 문장이 쌓이는 기록 웹앱 | [Live](https://moreum.vercel.app) | 웹 배포 |
 | **찍으면 일기** | 사진을 찍으면 타임라인으로 쌓이는 개인 사진 일기 (웹 · Android) | [Live](https://photo-diary-beta.vercel.app) | 웹 배포 · Android 에뮬레이터 검증 |
 | **knowledge-organizer** | 승인한 노트만 Obsidian 볼트에 안전하게 생성하는 로컬 도구 (FastAPI + SQLite) | [Repo](https://github.com/s22600080/knowledge-organizer) | 로컬 실행 도구 |
