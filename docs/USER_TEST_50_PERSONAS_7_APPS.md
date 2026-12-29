@@ -110,12 +110,12 @@ The following counts are based on completed GitHub Actions persona-test steps, n
 | App | Persona sessions designed | Sessions actually executed | Confirmed app defects | Fixed + regression-tested | Remaining blockers |
 |---|---:|---:|---:|---:|---|
 | foxletter | 50 | 50 (50 passed) | — | — | Full Godot CI completion; deeper clue-discovery and controller sessions beyond current action smoke |
-| bored-platform | 50 | 50 (50 passed) | — | — | Android emulator run; real multi-user backend behavior and physical-device accessibility |
+| bored-platform | 50 | 50 (50 passed) | — | — | Android API 34/36 emulator checks still running; real multi-user backend behavior and physical-device accessibility |
 | brain-explorer | 50 | Pending | — | — | Complete latest browser job; cognitive/medical efficacy is not established by UI tests |
-| moreum | 50 | 50 (50 passed) | — | 3 persona regressions added and passing | Android emulator run, human usability and contradiction/revision depth |
-| curriculum-routine-v3 | 50 | 50 (50 passed) | — | — | Android emulator run, multi-device conflict and production push behavior |
-| photo-diary | 50 | 50 (50 passed) | — | — | Android emulator run, real Google OAuth/Drive account testing |
-| bbok-alarm | 50 | 50 (50 passed) | — | — | Android emulator run and real alarm delivery under Doze/reboot/OEM battery policies |
+| moreum | 50 | 50 (50 passed) | — | 3 persona regressions added and passing | Android API 34 emulator still running (API 36 passed); human usability and contradiction/revision depth |
+| curriculum-routine-v3 | 50 | 50 (50 passed) | — | — | Multi-device conflict and production push behavior (API 34/36 emulators passed) |
+| photo-diary | 50 | 50 (50 passed) | — | — | Real Google OAuth/Drive account testing (API 34/36 emulators passed with fake Drive fixture) |
+| bbok-alarm | 50 | 50 (50 passed) | — | — | Android API 34/36 emulator checks still running; real alarm delivery under Doze/reboot/OEM battery policies |
 
 ## Exit criteria
 
