@@ -1,46 +1,29 @@
-# 김서윤 (`s22600080`)
+# 안녕하세요 👋 (s22600080)
 
-**한동대학교 전자공학심화 1학년**  
-카드가 없어서 무료 AI와 도구로 직접 쓸 수 있는 웹 앱, 모바일 앱, 게임을 만들고 있습니다.  
-개발은 AI와 함께 진행하며, **직접 검증하지 못한 항목은 미검증이라고 솔직하게 적습니다.**
+한동대학교에서 학습 도구와 캠퍼스 서비스를 직접 만들고 있습니다. 대표 프로젝트는 학습 루틴 관리(curriculum-routine-v3)와 교내 좌석 안내(한동자리)입니다. 설계 문서와 실제 구현을 함께 두고, 검증하지 않은 내용은 그렇게 표시합니다.
 
----
+**Hi!** I build small web and mobile apps for study planning and campus services, and I write down what I could not verify.
 
-## 만든 프로젝트
+## 대표 프로젝트
 
-### 웹 앱 & 생산성
-
-| 프로젝트 | 소개 | 바로가기 | 상태 / 검증 |
+| 프로젝트 | 한 줄 설명 | 스택 | 링크 |
 | --- | --- | --- | --- |
-| **커리큘럼 루틴** | FastAPI + PostgreSQL 백엔드와 오프라인 우선 PWA 동기화를 지원하는 학습 플래너 | [Live](https://curriculum-routine-v3.vercel.app) · [Repo](https://github.com/s22600080/curriculum-routine-v3) | 웹 배포 |
-| **한동자리** | 한동대학교 교내 스터디 공간 좌석 안내 시연 웹앱 | [Live](https://handong-jari.vercel.app) · [Repo](https://github.com/s22600080/handong-university-web-projects) | 시연 프로토타입 |
-| **모름도 괜찮아** | 질문에 고르기만 하면 나에 대한 문장이 쌓이는 기록 웹앱 | [Live](https://moreum.vercel.app) · [Repo](https://github.com/s22600080/moreum) | 웹 배포 |
-| **찍으면 일기** | 사진을 찍으면 타임라인으로 쌓이는 개인 사진 일기 (웹 · Android) | [Live](https://photo-diary-beta.vercel.app) · [Repo](https://github.com/s22600080/photo-diary) | 웹 배포 · Android 에뮬레이터 검증 |
-| **knowledge-organizer** | 승인한 노트만 Obsidian 볼트에 안전하게 생성하는 로컬 도구 (FastAPI + SQLite) | [Repo](https://github.com/s22600080/knowledge-organizer) | 로컬 실행 도구 · 자동 테스트 100건 통과 |
+| [curriculum-routine-v3](https://github.com/s22600080/curriculum-routine-v3) | 계정별 학습 계획을 PostgreSQL에 저장하고 여러 기기에서 동기화하는 PWA | FastAPI, PostgreSQL, PWA | [사이트](https://curriculum-routine-v3.vercel.app) |
+| [bored-platform](https://github.com/s22600080/bored-platform) | 심심함을 재미로 바꾸는 인터랙티브 미니게임 PWA (서버 없이 동작) | Next.js, TypeScript | [사이트](https://bored-platform.vercel.app) |
+| [handong-university-web-projects](https://github.com/s22600080/handong-university-web-projects) | 한동자리: 교내 학습공간 좌석 관리 프로토타입 | HTML | [사이트](https://handong-jari.vercel.app) |
+| [bbok-alarm](https://github.com/s22600080/bbok-alarm) | 놓친 알림을 방해되지 않는 순간에 다시 알려 주는 Android 스파이크와 시안 | Kotlin, Android | [시안](https://bbok-alarm.vercel.app) |
+| [curriculum-app](https://github.com/s22600080/curriculum-app) | 커리큘럼·공모전 매칭 모바일 앱 | Expo, React Native, Supabase | — |
 
-### 게임 & 인터랙티브
+## 이렇게 작업합니다
 
-| 프로젝트 | 소개 | 바로가기 | 상태 / 검증 |
-| --- | --- | --- | --- |
-| **여우와 잊힌 글자** | 16개의 방을 탐험하는 어두운 동화 메트로브레이니아 (Godot 4.7.2 Web) | [Play](https://foxletter.vercel.app) · [Repo](https://github.com/s22600080/foxletter) | 웹 배포 (키보드·터치·게임패드) |
-| **두뇌 탐험** | 3D 뇌를 돌려 보고 부위별 미니게임을 즐기는 웹·Android 인터랙티브 도감 | [Play](https://s22600080.github.io/brain-explorer/) · [Repo](https://github.com/s22600080/brain-explorer) | 웹 배포 · Android 앱 |
-| **bored-platform** | 백엔드 없이 바로 즐길 수 있는 미니게임 모음 PWA (Next.js Static Export) | [Play](https://bored-platform.vercel.app) · [Repo](https://github.com/s22600080/bored-platform) | 웹 배포 |
-| **종이 수학** | 종이를 접고 구부리며 배우는 3D 수학 Android 앱과 센서 종이 교구 | [Live](https://smart-math-paper.vercel.app) · [Repo](https://github.com/s22600080/smart-math-paper) | 웹 · 앱 구성 (실물 교구 시험 전) |
+- 설계 문서와 구현을 나란히 둡니다. 확인되지 않은 것은 "미검증"이라고 적습니다.
+- 보안: 로그인 제한은 아이디와 IP 기준이고, CDN 스크립트는 SRI로 고정합니다. 공개 저장소에는 시크릿과 개인정보를 넣지 않습니다.
+- 커밋 메시지는 Conventional Commits 형식(`feat:`, `fix:`, `docs:`)을 씁니다.
 
-### 안드로이드 유틸리티
+## Contact
 
-| 프로젝트 | 소개 | 바로가기 | 상태 / 검증 |
-| --- | --- | --- | --- |
-| **뾱알림** | 놓친 알림을 캐릭터가 화면 위에서 다시 알려 주는 Android 앱 | [Site](https://bbok-alarm.vercel.app) · [Repo](https://github.com/s22600080/bbok-alarm) | 출시 준비 중 (**실제 폰에서는 미검증**) |
-
----
-
-## 주로 쓰는 기술
-
-- **Web**: Next.js, React, TypeScript, Vite, Tailwind CSS, PWA
-- **Backend & Local**: FastAPI, PostgreSQL, SQLite
-- **Mobile & Game**: Android (Java / Kotlin), Three.js, Godot 4 (GDScript)
-
----
-
-> 무료로 쓸 수 있는 좋은 AI나 개발 도구가 있다면 언제든 추천해 주세요.
+- GitHub: [@s22600080](https://github.com/s22600080)
+<!-- 공개해도 되는 이메일이나 블로그 주소를 아래 형식으로 한 줄 추가하세요.
+- Email: you@example.com
+-->
+- 보안 문제는 [curriculum-routine-v3의 SECURITY.md](https://github.com/s22600080/curriculum-routine-v3/blob/main/SECURITY.md)에 적힌 방법으로 알려 주세요.
