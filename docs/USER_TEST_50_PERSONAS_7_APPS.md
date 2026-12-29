@@ -123,3 +123,10 @@ The following counts are based on completed GitHub Actions persona-test steps, n
 - Every confirmed P1/P2 defect has a regression test and a linked commit.
 - No claim of real account, notification delivery, cross-device sync, accessibility conformance, or learning efficacy without the corresponding evidence.
 - All 350 designed sessions have a result, or an explicit blocked/not-applicable reason. Do not convert unrun sessions into passes.
+
+
+## 2단계 행동 기반 UX 검증
+
+기존 350/350은 자동화 회귀 결과이며, 서로 다른 50개 성향의 실제 사용성 평가로 해석하지 않는다. 각 앱의 현재 페르소나 테스트는 화면·경로·행동 일부를 순환하므로 목표·탐색 전략·실패 대응·신뢰 기준이 서로 다른 행동 기반 시나리오가 추가로 필요하다.
+
+2단계 설계와 앱별 시나리오, 세션 기록 스키마, 심각도 기준, 실제 참가자 평가 프로토콜은 [USER_EXPERIENCE_VALIDATION_PHASE2.md](USER_EXPERIENCE_VALIDATION_PHASE2.md)에 기록했다. 이 문서는 테스트 설계이지, 2단계 시나리오가 이미 실행되었거나 실제 참가자 평가가 끝났다는 의미가 아니다.
