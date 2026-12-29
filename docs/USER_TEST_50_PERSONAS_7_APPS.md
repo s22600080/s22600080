@@ -1,6 +1,6 @@
 # 50-persona / 7-app adversarial usability test plan
 
- > Status: 350/350 automated persona-app sessions passed in CI. This is deterministic browser/Godot automation, not 50 human participants or 50 autonomous AI agents. Android emulator checks are tracked separately.
+> Status: 350/350 automated persona-app sessions passed in CI. This is deterministic browser/Godot automation, not 50 human participants or 50 autonomous AI agents. Android emulator checks are tracked separately.
 
 ## Target applications
 - **여우와 잊힌 글자** (`foxletter`): 타이틀→새 게임→이동/점프/상호작용→단서 발견→실패/재시도→저장·복귀. 패드·키보드·마우스 입력을 분리.
