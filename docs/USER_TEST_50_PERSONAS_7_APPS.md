@@ -1,6 +1,6 @@
 # 50-persona / 7-app adversarial usability test plan
 
-> Status: scenario design only. This document does not claim that 50 autonomous AI agents have executed the apps. Browser automation and CI evidence must be recorded separately from human/device evidence.
+ > Status: 350/350 automated persona-app sessions passed in CI. This is deterministic browser/Godot automation, not 50 human participants or 50 autonomous AI agents. Android emulator checks are tracked separately.
 
 ## Target applications
 - **여우와 잊힌 글자** (`foxletter`): 타이틀→새 게임→이동/점프/상호작용→단서 발견→실패/재시도→저장·복귀. 패드·키보드·마우스 입력을 분리.
@@ -95,27 +95,27 @@ The following counts are based on completed GitHub Actions persona-test steps, n
 
 | App | Designed | Executed | Result | Evidence |
 |---|---:|---:|---|---|
-| foxletter | 50 | 50 | **50 gameplay sessions passed** | Latest Godot CI #52452385064; the 50-session step passed with title screens plus gameplay jump/dash/candle/map paths. Remaining Godot contract/audio steps are still running. |
+| foxletter | 50 | 50 | **50 gameplay sessions passed** | Godot CI #52452385064 completed successfully; title and gameplay lifecycle sessions passed, along with existing room/boss/ending/save/audio contracts. |
 | bored-platform | 50 | 50 | **50 passed** | Latest CI #52451762714; 50 isolated contexts rotate through the full page/game catalog, with six widths, light/dark and reduced-motion variants. |
-| brain-explorer | 50 | Pending | Running | App CI #52451696750; latest commit varies age mode, region and game per persona; Playwright install step is still running. |
+| brain-explorer | 50 | 50 | **50 passed** | App CI #52452876165; logs confirm 10/20/30/40/50 session milestones. Android API 34/36 also passed. |
 | moreum | 50 | 50 | **50 passed** | Checks #52451108046; pytest reported 115 passed, 1 warning. |
 | curriculum-routine-v3 | 50 | 50 | **50 passed** | Latest CI #52451674698; 50 isolated contexts × five navigation screens with alternating navigation order. Existing frontend tests: 50 passed. |
 | photo-diary | 50 | 50 | **50 passed** | Browser job #162257664345 in test run #52451259031; synthetic Drive fixture, six widths, themes and motion variants. |
 | bbok-alarm | 50 | 50 | **50 passed** | Latest CI #52451686923; 50 isolated Chromium contexts with varied family-text, delivery and filtered-ad notification flows. |
 
-**Current verified persona-session result: 300/350 passed, 50 pending.** The only pending persona suite is Brain Explorer. The Foxletter persona step has passed; its remaining non-persona Godot contract/audio steps are still running. Pending runs are not counted as passes.
+**Current verified persona-session result: 350/350 passed.** All seven persona suites completed successfully. This is automated UI coverage, not a human usability study.
 
 ## Result ledger
 
 | App | Persona sessions designed | Sessions actually executed | Confirmed app defects | Fixed + regression-tested | Remaining blockers |
 |---|---:|---:|---:|---:|---|
 | foxletter | 50 | 50 (50 passed) | — | — | Full Godot CI completion; deeper clue-discovery and controller sessions beyond current action smoke |
-| bored-platform | 50 | 50 (50 passed) | — | — | Android API 34/36 emulator checks still running; real multi-user backend behavior and physical-device accessibility |
-| brain-explorer | 50 | Pending | — | — | Complete latest browser job; cognitive/medical efficacy is not established by UI tests |
-| moreum | 50 | 50 (50 passed) | — | 3 persona regressions added and passing | Android API 34 emulator still running (API 36 passed); human usability and contradiction/revision depth |
+| bored-platform | 50 | 50 (50 passed) | — | — | Real multi-user backend behavior and physical-device accessibility |
+| brain-explorer | 50 | 50 (50 passed) | — | — | Cognitive/medical efficacy is not established by UI tests; Android API 34/36 emulators passed |
+| moreum | 50 | 50 (50 passed) | — | 3 persona regressions added and passing | Android API 34 retry in progress after emulator ADB timeout (API 36 passed); human usability and contradiction/revision depth |
 | curriculum-routine-v3 | 50 | 50 (50 passed) | — | — | Multi-device conflict and production push behavior (API 34/36 emulators passed) |
 | photo-diary | 50 | 50 (50 passed) | — | — | Real Google OAuth/Drive account testing (API 34/36 emulators passed with fake Drive fixture) |
-| bbok-alarm | 50 | 50 (50 passed) | — | — | Android API 34/36 emulator checks still running; real alarm delivery under Doze/reboot/OEM battery policies |
+| bbok-alarm | 50 | 50 (50 passed) | — | — | Real alarm delivery under Doze/reboot/OEM battery policies |
 
 ## Exit criteria
 
