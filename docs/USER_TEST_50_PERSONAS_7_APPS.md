@@ -89,17 +89,33 @@
 - **photo-diary**: Browser suite uses a fake Drive fixture and covers search, mood/todo filters, editing, lightbox keyboard controls, calendar, ZIP export, account panel and deletion cancellation. It does not prove real Google OAuth/Drive sync.
 - **bbok-alarm**: Browser suite covers demo notification examples, duplicate suppression, keyboard activation, privacy copy and responsive pages. It does not prove Android alarm delivery under real background/Doze/OEM restrictions.
 
-## Result ledger (fill only from observed runs)
+## Automated execution record — 2026-12-29
 
-| App | Persona sessions designed | Sessions actually executed | Confirmed defects | Fixed + regression-tested | Remaining blockers |
+The following counts are based on completed GitHub Actions browser jobs, not on test design alone. Each session used a fresh browser context (or a fresh Godot title-scene lifecycle for the game).
+
+| App | Designed | Executed | Result | Evidence |
+|---|---:|---:|---|---|
+| foxletter | 50 | 0 valid UI sessions | Harness setup failed; corrected to load the scene after autoload initialization; rerun pending | Godot CI run #52451396839 failed before UI checks because the title scene was preloaded before the GameAudio autoload was registered. Fix committed; latest rerun pending. |
+| bored-platform | 50 | 50 | **50 passed** | CI #52450964010; 50 isolated contexts × home/explore, six widths, light/dark, reduced-motion variants. Existing route/game and state tests also passed. |
+| brain-explorer | 50 | Pending | Running | App CI #52450979032; Playwright setup/build stage still running at last check. |
+| moreum | 50 | 50 | **50 passed** | Checks #52451108046; pytest reported 115 passed, 1 warning. One selector ambiguity in the first run was corrected before the passing run. |
+| curriculum-routine-v3 | 50 | 50 | **50 passed** | CI #52451013015; 50 isolated contexts × five navigation screens. Existing frontend tests: 50 passed. |
+| photo-diary | 50 | 50 | **50 passed** | Browser job #162257664345 in test run #52451259031; synthetic Drive fixture, six widths, themes and motion variants. |
+| bbok-alarm | 50 | 50 | **50 passed** | CI #52450992218; 50 isolated Chromium contexts, notification demo and inbox flow. |
+
+**Current confirmed persona-session result: 250/350 passed, 50 pending, 50 not yet validly executed.** A failed test harness is not an app defect and is not counted as a pass. The first Foxletter harness attempt was invalid because the test preloaded a scene script that references an autoload singleton; the harness now loads the scene after the SceneTree starts. That correction still needs a successful CI rerun.
+
+## Result ledger
+
+| App | Persona sessions designed | Sessions actually executed | Confirmed app defects | Fixed + regression-tested | Remaining blockers |
 |---|---:|---:|---:|---:|---|
-| foxletter | 50 | 0 (not yet executed as 50 independent persona sessions) | — | — | Run persona-specific flows; separate CI, mocks, real account and device evidence |
-| bored-platform | 50 | 0 (not yet executed as 50 independent persona sessions) | — | — | Run persona-specific flows; separate CI, mocks, real account and device evidence |
-| brain-explorer | 50 | 0 (not yet executed as 50 independent persona sessions) | — | — | Run persona-specific flows; separate CI, mocks, real account and device evidence |
-| moreum | 50 | 0 (not yet executed as 50 independent persona sessions) | — | — | Run persona-specific flows; separate CI, mocks, real account and device evidence |
-| curriculum-routine-v3 | 50 | 0 (not yet executed as 50 independent persona sessions) | — | — | Run persona-specific flows; separate CI, mocks, real account and device evidence |
-| photo-diary | 50 | 0 (not yet executed as 50 independent persona sessions) | — | — | Run persona-specific flows; separate CI, mocks, real account and device evidence |
-| bbok-alarm | 50 | 0 (not yet executed as 50 independent persona sessions) | — | — | Run persona-specific flows; separate CI, mocks, real account and device evidence |
+| foxletter | 50 | 0 valid UI sessions | — | — | Confirm corrected Godot persona harness; add deeper clue-discovery and controller scenarios |
+| bored-platform | 50 | 50 (50 passed) | — | — | Real multi-user backend behavior and real device accessibility still need evidence |
+| brain-explorer | 50 | Pending | — | — | Complete browser job; cognitive/medical efficacy is not established by UI tests |
+| moreum | 50 | 50 (50 passed) | — | 3 persona regressions added and passing | Human usability, contradiction/revision depth, and real Android device testing |
+| curriculum-routine-v3 | 50 | 50 (50 passed) | — | — | Multi-device conflict and production push behavior |
+| photo-diary | 50 | 50 (50 passed) | — | — | Real Google OAuth/Drive account testing and physical-device behavior |
+| bbok-alarm | 50 | 50 (50 passed) | — | — | Real Android alarm delivery under Doze/reboot/OEM battery policies |
 
 ## Exit criteria
 
