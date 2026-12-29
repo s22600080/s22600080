@@ -95,23 +95,23 @@ The following counts are based on completed GitHub Actions browser jobs, not on 
 
 | App | Designed | Executed | Result | Evidence |
 |---|---:|---:|---|---|
-| foxletter | 50 | 0 valid UI sessions | Harness setup failed; corrected to load the scene after autoload initialization; rerun pending | Godot CI run #52451396839 failed before UI checks because the title scene was preloaded before the GameAudio autoload was registered. Fix committed; latest rerun pending. |
-| bored-platform | 50 | 50 | **50 passed** | CI #52450964010; 50 isolated contexts × home/explore, six widths, light/dark, reduced-motion variants. Existing route/game and state tests also passed. |
-| brain-explorer | 50 | Pending | Running | App CI #52450979032; Playwright setup/build stage still running at last check. |
-| moreum | 50 | 50 | **50 passed** | Checks #52451108046; pytest reported 115 passed, 1 warning. One selector ambiguity in the first run was corrected before the passing run. |
-| curriculum-routine-v3 | 50 | 50 | **50 passed** | CI #52451013015; 50 isolated contexts × five navigation screens. Existing frontend tests: 50 passed. |
+| foxletter | 50 | 50 | **50 passed** | Godot CI #52451563932; P01–P50 title-screen scene sessions across five viewport profiles. Existing Metroidvania route, room, boss, ending, save and audio checks also passed. |
+| bored-platform | 50 | 50 | Earlier version: **50 passed**; latest broader route variant pending | CI #52450964010 passed 50 contexts × home/explore. Newer commit adds rotation through the full page/game catalog and has a rerun queued (#52451762714). |
+| brain-explorer | 50 | Pending | Running | App CI #52451696750; latest commit varies age mode, region and game per persona; browser build stage still running at last check. |
+| moreum | 50 | 50 | **50 passed** | Checks #52451108046; pytest reported 115 passed, 1 warning. |
+| curriculum-routine-v3 | 50 | 50 | **50 passed** | Latest CI #52451674698; 50 isolated contexts × five navigation screens with alternating navigation order. Existing frontend tests: 50 passed. |
 | photo-diary | 50 | 50 | **50 passed** | Browser job #162257664345 in test run #52451259031; synthetic Drive fixture, six widths, themes and motion variants. |
-| bbok-alarm | 50 | 50 | **50 passed** | CI #52450992218; 50 isolated Chromium contexts, notification demo and inbox flow. |
+| bbok-alarm | 50 | 50 | **50 passed** | Latest CI #52451686923; 50 isolated Chromium contexts with varied family-text, delivery and filtered-ad notification flows. |
 
-**Current confirmed persona-session result: 250/350 passed, 50 pending, 50 not yet validly executed.** A failed test harness is not an app defect and is not counted as a pass. The first Foxletter harness attempt was invalid because the test preloaded a scene script that references an autoload singleton; the harness now loads the scene after the SceneTree starts. That correction still needs a successful CI rerun.
+**Current verified result: 250/350 passed, 100 pending.** Bored Platform's first 50-session run passed, but a later commit broadened persona route coverage; that newer version is awaiting rerun. Brain Explorer's 50 sessions are also awaiting completion. Do not treat pending runs as passes.
 
 ## Result ledger
 
 | App | Persona sessions designed | Sessions actually executed | Confirmed app defects | Fixed + regression-tested | Remaining blockers |
 |---|---:|---:|---:|---:|---|
-| foxletter | 50 | 0 valid UI sessions | — | — | Confirm corrected Godot persona harness; add deeper clue-discovery and controller scenarios |
-| bored-platform | 50 | 50 (50 passed) | — | — | Real multi-user backend behavior and real device accessibility still need evidence |
-| brain-explorer | 50 | Pending | — | — | Complete browser job; cognitive/medical efficacy is not established by UI tests |
+| foxletter | 50 | 50 (50 passed) | — | — | Deep clue-discovery, sequence-breaking and controller sessions beyond title-screen smoke |
+| bored-platform | 50 | 50 earlier; latest route variant pending | — | — | Complete latest CI; real multi-user backend behavior and physical-device accessibility |
+| brain-explorer | 50 | Pending | — | — | Complete latest browser job; cognitive/medical efficacy is not established by UI tests |
 | moreum | 50 | 50 (50 passed) | — | 3 persona regressions added and passing | Human usability, contradiction/revision depth, and real Android device testing |
 | curriculum-routine-v3 | 50 | 50 (50 passed) | — | — | Multi-device conflict and production push behavior |
 | photo-diary | 50 | 50 (50 passed) | — | — | Real Google OAuth/Drive account testing and physical-device behavior |
