@@ -91,25 +91,25 @@
 
 ## Automated execution record — 2026-12-29
 
-The following counts are based on completed GitHub Actions browser jobs, not on test design alone. Each session used a fresh browser context (or a fresh Godot title-scene lifecycle for the game).
+The following counts are based on completed GitHub Actions browser jobs, not on test design alone. Each session used a fresh browser context (or a fresh Godot scene lifecycle).
 
 | App | Designed | Executed | Result | Evidence |
 |---|---:|---:|---|---|
-| foxletter | 50 | 50 | **50 passed** | Godot CI #52451563932; P01–P50 title-screen scene sessions across five viewport profiles. Existing Metroidvania route, room, boss, ending, save and audio checks also passed. |
-| bored-platform | 50 | 50 | Earlier version: **50 passed**; latest broader route variant pending | CI #52450964010 passed 50 contexts × home/explore. Newer commit adds rotation through the full page/game catalog and has a rerun queued (#52451762714). |
-| brain-explorer | 50 | Pending | Running | App CI #52451696750; latest commit varies age mode, region and game per persona; browser build stage still running at last check. |
+| foxletter | 50 | Previous title-only version: 50 passed; latest expanded run pending | Latest test now also starts 50 game scenes and cycles jump/dash/candle/map actions | Previous Godot CI #52451563932 passed title-screen sessions. Expanded gameplay commit is pending in CI #52451987452. |
+| bored-platform | 50 | Earlier version: 50 passed; latest expanded route variant pending | Latest run rotates through the full page/game catalog | CI #52450964010 passed home/explore. Latest route and Android cold-start retry changes are running in #52451762714. |
+| brain-explorer | 50 | Pending | Running | App CI #52451696750; latest commit varies age mode, region and game per persona. |
 | moreum | 50 | 50 | **50 passed** | Checks #52451108046; pytest reported 115 passed, 1 warning. |
 | curriculum-routine-v3 | 50 | 50 | **50 passed** | Latest CI #52451674698; 50 isolated contexts × five navigation screens with alternating navigation order. Existing frontend tests: 50 passed. |
 | photo-diary | 50 | 50 | **50 passed** | Browser job #162257664345 in test run #52451259031; synthetic Drive fixture, six widths, themes and motion variants. |
 | bbok-alarm | 50 | 50 | **50 passed** | Latest CI #52451686923; 50 isolated Chromium contexts with varied family-text, delivery and filtered-ad notification flows. |
 
-**Current verified result: 250/350 passed, 100 pending.** Bored Platform's first 50-session run passed, but a later commit broadened persona route coverage; that newer version is awaiting rerun. Brain Explorer's 50 sessions are also awaiting completion. Do not treat pending runs as passes.
+**Current verified result: 200/350 passed, 150 pending.** Bored Platform and Foxletter each had an earlier 50-session smoke run pass, but newer commits expanded the actions/routes and require a fresh pass. Brain Explorer's 50 sessions are also awaiting completion. Pending runs are not counted as passes.
 
 ## Result ledger
 
 | App | Persona sessions designed | Sessions actually executed | Confirmed app defects | Fixed + regression-tested | Remaining blockers |
 |---|---:|---:|---:|---:|---|
-| foxletter | 50 | 50 (50 passed) | — | — | Deep clue-discovery, sequence-breaking and controller sessions beyond title-screen smoke |
+| foxletter | 50 | 50 title-only earlier; expanded 50 gameplay sessions pending | — | — | Confirm expanded jump/dash/candle/map runs; deeper clue-discovery and controller sessions |
 | bored-platform | 50 | 50 earlier; latest route variant pending | — | — | Complete latest CI; real multi-user backend behavior and physical-device accessibility |
 | brain-explorer | 50 | Pending | — | — | Complete latest browser job; cognitive/medical efficacy is not established by UI tests |
 | moreum | 50 | 50 (50 passed) | — | 3 persona regressions added and passing | Human usability, contradiction/revision depth, and real Android device testing |
