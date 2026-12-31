@@ -14,7 +14,6 @@
 | **모름도 괜찮아** | 나를 잘 모르는 사람을 위해, 그림과 짧은 선택으로 자기 이해 기록을 쌓는 웹·Android 앱 | [Live](https://moreum.vercel.app) · [Repo](https://github.com/s22600080/moreum) | 웹 CI 통과 · Android 안정성 재검증 및 UX 평가 진행 |
 | **찍으면 일기** | 사진과 글을 Google Drive에 보관하는 개인 사진 일기 | [Live](https://photo-diary-beta.vercel.app) · [Repo](https://github.com/s22600080/photo-diary) | 웹·Android CI 통과 · 실제 Google 계정/Drive 검증 전 |
 | **Knowledge Organizer** | 승인한 노트를 Obsidian Vault에 안전하게 다루는 로컬 도구 | [Repo](https://github.com/s22600080/knowledge-organizer) | 자동 테스트/Windows 패키지 통과 · 실제 Vault 검증 전 |
-| **한동자리** | 한동대학교 스터디 공간 좌석 안내 프로토타입 | [Live](https://handong-jari.vercel.app) | 프로토타입 · 현장 파일럿 전 |
 
 ### 게임·탐험·인터랙티브
 
