@@ -1,8 +1,8 @@
 # 안녕하세요 👋 (s22600080)
 
-한동대학교에서 학습 도구와 캠퍼스 서비스를 AI와 함께 만들고 있습니다. 무료 AI와 개발 도구를 활용해 웹 앱, 모바일 앱, 게임을 만들며, 설계 문서와 실제 구현을 함께 관리합니다. 확인하지 못한 내용은 미검증으로 표시합니다.
+한동대학교에서 학습 도구와 앱을 AI와 함께 만들고 있습니다. 무료 AI와 개발 도구를 활용해 웹 앱, 모바일 앱, 게임을 만들며, 설계 문서와 실제 구현을 함께 관리합니다. 확인하지 못한 내용은 미검증으로 표시합니다.
 
-**Hi!** With AI, I build web and mobile apps, games, and campus tools. I distinguish automated CI evidence from real-device and real-user validation.
+**Hi!** With AI, I build web and mobile apps, games, and learning tools. I distinguish automated CI evidence from real-device and real-user validation.
 
 ## 대표 프로젝트
 
