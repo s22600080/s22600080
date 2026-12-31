@@ -1,8 +1,8 @@
 # 안녕하세요 👋 (s22600080)
 
-한동대학교에서 학습 도구와 캠퍼스 서비스를 직접 만들고 있습니다. 무료 AI와 개발 도구를 활용해 웹 앱, 모바일 앱, 게임을 만들며, 설계 문서와 실제 구현을 함께 관리합니다. 확인하지 못한 내용은 미검증으로 표시합니다.
+한동대학교에서 학습 도구와 캠퍼스 서비스를 AI와 함께 만들고 있습니다. 무료 AI와 개발 도구를 활용해 웹 앱, 모바일 앱, 게임을 만들며, 설계 문서와 실제 구현을 함께 관리합니다. 확인하지 못한 내용은 미검증으로 표시합니다.
 
-**Hi!** I build web and mobile apps, games, and campus tools. I distinguish automated CI evidence from real-device and real-user validation.
+**Hi!** With AI, I build web and mobile apps, games, and campus tools. I distinguish automated CI evidence from real-device and real-user validation.
 
 ## 대표 프로젝트
 
@@ -11,10 +11,10 @@
 | 프로젝트 | 소개 | 바로가기 | 상태 / 검증 |
 | --- | --- | --- | --- |
 | **커리큘럼 루틴** | 계정별 학습 계획과 집중 기록을 관리하는 PWA | [Live](https://curriculum-routine-v3.vercel.app) · [Repo](https://github.com/s22600080/curriculum-routine-v3) | 웹·Android CI 통과 · 다중 기기 운영 충돌 검증 전 |
-| **모름도 괜찮아** | 그림과 짧은 선택으로 자기 이해 기록을 쌓는 웹·Android 앱 | [Live](https://moreum.vercel.app) · [Repo](https://github.com/s22600080/moreum) | 웹 CI 통과 · Android 안정성 재검증 및 UX 평가 진행 |
+| **모름도 괜찮아** | 나를 잘 모르는 사람을 위해, 그림과 짧은 선택으로 자기 이해 기록을 쌓는 웹·Android 앱 | [Live](https://moreum.vercel.app) · [Repo](https://github.com/s22600080/moreum) | 웹 CI 통과 · Android 안정성 재검증 및 UX 평가 진행 |
 | **찍으면 일기** | 사진과 글을 Google Drive에 보관하는 개인 사진 일기 | [Live](https://photo-diary-beta.vercel.app) · [Repo](https://github.com/s22600080/photo-diary) | 웹·Android CI 통과 · 실제 Google 계정/Drive 검증 전 |
 | **Knowledge Organizer** | 승인한 노트를 Obsidian Vault에 안전하게 다루는 로컬 도구 | [Repo](https://github.com/s22600080/knowledge-organizer) | 자동 테스트/Windows 패키지 통과 · 실제 Vault 검증 전 |
-| **한동자리** | 한동대학교 스터디 공간 좌석 안내 프로토타입 | [Live](https://handong-jari.vercel.app) · [Repo](https://github.com/s22600080/handong-university-web-projects) | 프로토타입 · 현장 파일럿 전 |
+| **한동자리** | 한동대학교 스터디 공간 좌석 안내 프로토타입 | [Live](https://handong-jari.vercel.app) | 프로토타입 · 현장 파일럿 전 |
 
 ### 게임·탐험·인터랙티브
 
@@ -29,15 +29,9 @@
 
 | 프로젝트 | 소개 | 바로가기 | 상태 / 검증 |
 | --- | --- | --- | --- |
-| **뾱알림** | 놓친 알림을 캐릭터가 화면 위에서 다시 알려 주는 Android 앱 | [Site](https://bbok-alarm.vercel.app) · [Repo](https://github.com/s22600080/bbok-alarm) | Android CI 통과 · 실제 폰/제조사별 절전 검증 전 |
+| **뾱알림** | 알림을 놓치지 않으려고 만든, 놓친 알림을 캐릭터가 화면 위에서 다시 알려 주는 Android 앱 | [Site](https://bbok-alarm.vercel.app) · [Repo](https://github.com/s22600080/bbok-alarm) | Android CI 통과 · 실제 폰/제조사별 절전 검증 전 |
 
-## 출시 준비 및 사용자 경험 검증
-
-11개 프로젝트의 최신 CI 근거, 출시 판단, 미검증 항목은 [프로젝트 출시 준비 매트릭스](docs/PROJECT_RELEASE_MATRIX_2026-12-29.md)에서 확인할 수 있습니다.
-
-7개 앱의 기존 자동화 테스트는 350/350 통과 기록이 있습니다. 이는 실제 사용자 50명의 평가가 아니며, 행동 기반 시나리오와 실제 참가자 사용성 평가는 별도 관문으로 진행합니다. 상세 계획은 [50개 페르소나 자동화 테스트 기록](docs/USER_TEST_50_PERSONAS_7_APPS.md), [2단계 사용자 경험 검증 설계](docs/USER_EXPERIENCE_VALIDATION_PHASE2.md), [실제 참가자 평가 진행자 가이드](docs/UX_PARTICIPANT_SESSION_GUIDE.md)를 참고해 주세요.
-
-**중요:** 자동 테스트 통과는 실제 기기, 실제 계정, 실제 사용자, 법률 검토, 물리 센서 검증을 대신하지 않습니다. 아직 확인하지 않은 기능은 출시 완료로 표시하지 않습니다.
+테스트 기록과 남은 검증은 [프로젝트 출시 준비 매트릭스](docs/PROJECT_RELEASE_MATRIX_2026-12-29.md)에 있습니다. 자동 테스트 통과가 실제 기기·실제 사용자 검증을 뜻하지는 않습니다.
 
 ## 이렇게 작업합니다
 
