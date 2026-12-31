@@ -139,7 +139,7 @@
 - 위치 권한은 사용자가 위치 저장을 켤 때만 별도로 요청하도록 바꿨다. 사진 접근 권한과 위치 권한을 한 번에 묶어 요구하지 않는다.
 - Android 14 이상에서 `READ_MEDIA_VISUAL_USER_SELECTED`만 허용한 경우도 미디어 접근이 가능하다고 인식하도록 수정했다.
 - Android E2E에 권한 안내 문구와 선택 사진 권한 경로를 확인하는 검사를 추가했다.
-- 수정 커밋: `e9387980f0d1fd651f3e24b5cd27e24a803f257b`, `8bd7a72480397c264a95dcee6bc873d620fc4c2b`, `f9f304f11f0a021955efe0a81c6b7a19a6f06fab`, `342df3bf18caee42e97de26f36f32a80ec5c1808`, `ade9a96af1e04e21aecb081151880e45cb865920`, `9355dd9c172bc691e00680ac835db4851457f9c4`, `a84857622260fa0683a654631648b60f0fe6a470`, `d84717807f0ce4113087dd5fa8eb945bc61986ca`, `42cf1121b50fe3de28f49c4f6ac31a018f4e59c4`.
+- 수정 커밋: `e9387980f0d1fd651f3e24b5cd27e24a803f257b`, `8bd7a72480397c264a95dcee6bc873d620fc4c2b`, `f9f304f11f0a021955efe0a81c6b7a19a6f06fab`, `342df3bf18caee42e97de26f36f32a80ec5c1808`, `ade9a96af1e04e21aecb081151880e45cb865920`, `9355dd9c172bc691e00680ac835db4851457f9c4`, `a84857622260fa0683a654631648b60f0fe6a470`, `d84717807f0ce4113087dd5fa8eb945bc61986ca`, `42cf1121b50fe3de28f49c4f6ac31a018f4e59c4`, `23dd4c3f0b5787f6ed3460a814220b04b75db9b4`, `9cfed530699362c2b5835493a9653d76eb0e28a8`, `f97abe76288362b4f0685eda759263965c8602e1`.
 - 새 CI 결과와 Android 실기기 동작은 아직 확인이 필요하다.
 
 **남은 우선순위: P1**
